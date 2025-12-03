@@ -121,6 +121,22 @@ export default function AboutSection() {
             bin
           </Highlighter>
           — just refactoring life again!&rdquo;
+          <br />
+          <span className="text-sm md:text-xs">
+            A{" "}
+            <Highlighter action="underline" color="#FFB86B">
+              Former Frontend
+            </Highlighter>{" "}
+            dev, currently a{" "}
+            <Highlighter action="highlight" color="#A78BFA">
+              handyman
+            </Highlighter>{" "}
+            dev, focusing on{" "}
+            <Highlighter action="underline" color="#61DAFB">
+              Backend
+            </Highlighter>
+            .
+          </span>
         </div>
 
         {/* <div
